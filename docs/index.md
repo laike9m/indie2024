@@ -10,7 +10,7 @@ sidebar_label: "关于本书"
 
 大家好，我是 [laike9m](https://laike9m.com/)。关注我一段时间的朋友们可能知道，我喜欢写文章，但从来不写年终总结——值得写的往往已经写过，其它的似乎也没什么可写。**然而 2024 对我是特别的：我踏上了独立开发之旅，发布了自己的第一款产品 [Clicknow](https://clicknow.ai)**。作为一个新手，我还难言有什么成功经验。但这短短一年确让我有很多体悟，因此想以年终总结的形式记录一下。
 
-本书免费且[开源](https://github.com/laike9m/indie2024)。同时提供[付费 PDF 版本](https://laike9m.lemonsqueezy.com/)，包含额外内容（产品的收入情况）。
+本书免费且[开源](https://github.com/laike9m/indie2024)。
 
 那就让我们开始吧。
 
@@ -18,7 +18,7 @@ sidebar_label: "关于本书"
 
 ### 版权声明
 
-[网站](https://indie2024.laike9m.com/)的公开内容采用 [CC BY-NC-ND 4.0](http://creativecommons.org/licenses/by-nc-nd/4.0/) 进行许可，不包含额外章节。
+[网站](https://indie2024.laike9m.com/)的公开内容采用 [CC BY-NC-ND 4.0](http://creativecommons.org/licenses/by-nc-nd/4.0/) 进行许可。
 
 这意味着您可以自由分享、复制和传播本作品的整体或部分内容，但须遵守下列条件:
 

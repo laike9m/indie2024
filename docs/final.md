@@ -13,6 +13,4 @@ sidebar_position: 10
 - 尝试和 influencer 合作进行推广
 - [做一个 SaaS](https://podwise.ai/dashboard/episodes/2569719?locate=4139)
 
-如果你想获得本书的 PDF 版（包含额外章节：产品的收入情况），可[在此购买](https://laike9m.lemonsqueezy.com/)。
-
 最后，感谢各位的阅读。
